@@ -1,0 +1,16 @@
+Welcome to the ComputationalRules wiki!
+
+## Algorithmic Law
+
+* coming
+
+## Computational Legal Systems
+
+* coming
+
+## Adaptive Licensing
+
+This MIT research approach in the pharma context(called "Adaptive Licensing") is loosely related to the adaptive rules research work
+ 
+* https://cbi.mit.edu/wp-content/uploads/2013/08/Adaptive-Licensing-creating-a-safe-haven-for-discussions.pdf
+* http://onlinelibrary.wiley.com/wol1/doi/10.1038/clpt.2013.95/full
