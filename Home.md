@@ -14,3 +14,7 @@ This MIT research approach in the pharma context(called "Adaptive Licensing") is
  
 * https://cbi.mit.edu/wp-content/uploads/2013/08/Adaptive-Licensing-creating-a-safe-haven-for-discussions.pdf
 * http://onlinelibrary.wiley.com/wol1/doi/10.1038/clpt.2013.95/full
+
+# Example Old School Law
+
+* See: http://www2.oaklandnet.com/government/o/PWA/o/EC/s/BicycleandPedestrianProgram/OAK024597
