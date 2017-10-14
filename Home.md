@@ -18,6 +18,6 @@ This MIT research approach in the pharma context(called "Adaptive Licensing") is
 # Example Old School Law
 
 * See: Oakland bike rules 
-  - https://github.com/mitmedialab/ComputationalRules/blob/master/docs/oak024982.pdf
+  - https://github.com/mitmedialab/ComputationalRules/blob/master/docs/oak024982.pdf (legal authority for these rules starts on page 139)
   - http://www2.oaklandnet.com/oakca1/groups/pwa/documents/report/oak024982.pdf (page 139) and 
   - http://www2.oaklandnet.com/government/o/PWA/o/EC/s/BicycleandPedestrianProgram/OAK024597
